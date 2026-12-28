@@ -1,5 +1,3 @@
-# Rewind
-
 <p align="center">
   <img src="src-tauri/icons/icon.png" width="128" alt="Rewind Logo">
 </p>
