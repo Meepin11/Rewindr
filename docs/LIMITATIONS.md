@@ -2,8 +2,6 @@
 
 ## Pending hardware verification
 
-- League of Legends can miss all global shortcuts while focused. Alt+F8 worked after Alt+Tab on an earlier build. The new fallback needs gameplay verification, including duplicate checks and tray mode. The Library shows whether a clip actually saved.
-
 - Windows HDR capture requires DXGI floating-point desktop duplication and a working D3D11 compute and video pipeline. If unavailable, capture can fail. Live exposure, HDR switching and GPU performance are pending verification. Output is SDR.
 - One NVIDIA tester reported saved clips showing a black screen or desktop instead of gameplay, including Apex Legends. The capture changes have automated coverage. Live gameplay remains unverified.
 - One AMD tester reported AMF failures. Driver compatibility, the native texture path and fallback on AMD still need testing. Intel Quick Sync and hybrid graphics also need verification.
