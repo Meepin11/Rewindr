@@ -1,5 +1,15 @@
 # Rewind
 
+<p align="center">
+  <img src="src-tauri/icons/icon.png" width="128" alt="Rewind Logo">
+</p>
+
+<h1 align="center">Rewind</h1>
+
+<p align="center">
+  Save a moment after it happens.
+</p>
+
 A completely ad-free payment-free annoying-free clipping software for Windows.
 
 Rewind is free and works offline on Windows 10 and 11 x64. It has no accounts, ads, telemetry or watermarks. See the [release notes](CHANGELOG.md), [known limitations](docs/LIMITATIONS.md) and [privacy notice](docs/PRIVACY.md).
