@@ -2,7 +2,7 @@
   <img src="src-tauri/icons/icon.png" width="128" alt="Rewind Logo">
 </p>
 
-<h1 align="center">Rewind</h1>
+<h1 align="center">Rewindr</h1>
 
 <p align="center">
   Save a moment after it happens.
@@ -10,11 +10,11 @@
 
 A completely ad-free payment-free annoying-free clipping software for Windows.
 
-Rewind is free and works offline on Windows 10 and 11 x64. It has no accounts, ads, telemetry or watermarks. See the [release notes](CHANGELOG.md), [known limitations](docs/LIMITATIONS.md) and [privacy notice](docs/PRIVACY.md).
+Rewindr is free and works offline on Windows 10 and 11 x64. It has no accounts, ads, telemetry or watermarks. See the [release notes](CHANGELOG.md), [known limitations](docs/LIMITATIONS.md) and [privacy notice](docs/PRIVACY.md).
 
 ## Optional update checks
 
-In **Settings → Application**, choose **Check for Updates** or enable **Check for Updates on Startup** and save. Startup checks are off by default. GitHub receives your IP address when Rewind requests the public release list. Rewind displays release notes and lets you decide whether to open the release page. Downloads and installation are manual. See the [privacy notice](docs/PRIVACY.md).
+In **Settings → Application**, choose **Check for Updates** or enable **Check for Updates on Startup** and save. Startup checks are off by default. GitHub receives your IP address when Rewindr requests the public release list. Rewindr displays release notes and lets you decide whether to open the release page. Downloads and installation are manual. See the [privacy notice](docs/PRIVACY.md).
 
 ## What it does
 
@@ -34,13 +34,13 @@ In **Settings → Application**, choose **Check for Updates** or enable **Check 
 | Editor | Trim clips; keep the original alongside or replace it. |
 | Reliability | Auto-recovers from capture failures, warns if the save drive disappears (never saves elsewhere), clips are written as `.part` and renamed only when complete. |
 
-## Help build Rewind
+## Help build Rewindr
 
 Windows is the supported platform. Linux and macOS ports, translations, accessibility testing and graphics driver coverage are welcome. See [contribution opportunities](CONTRIBUTING.md) for starting points and the [playtest checklist](docs/MANUAL_TESTS.md) for ways to help without writing code.
 
 ## For developers
 
-Rewind uses Tauri 2, Rust, React, TypeScript and Tailwind 4. SDR capture uses FFmpeg’s `ddagrab` or D3D11. HDR capture uses D3D11 to tone-map linear scRGB into SDR BT.709. WASAPI supplies audio. Rewind saves one-second MPEG-TS segments and exports clips by stream copy.
+Rewindr uses Tauri 2, Rust, React, TypeScript and Tailwind 4. SDR capture uses FFmpeg’s `ddagrab` or D3D11. HDR capture uses D3D11 to tone-map linear scRGB into SDR BT.709. WASAPI supplies audio. Rewindr saves one-second MPEG-TS segments and exports clips by stream copy.
 
 Use Windows x64 with Node.js 24, Rust stable (MSVC), C++ Build Tools, the Windows SDK and WebView2. Install the locked dependencies. Place matching FFmpeg and FFprobe Windows builds in src-tauri/resources alongside FFMPEG-LICENSE.txt. For the candidate use Gyan Essentials 9.0.1 and check the hashes in THIRD_PARTY_NOTICES.md. Media binaries are separate build inputs. Obtain the matching Windows x64 tools and license from the [Gyan release](https://github.com/GyanD/codexffmpeg/releases/tag/9.0.1). Set REWIND_FFMPEG_SRC to the extracted bin directory and run npm run prepare:ffmpeg before building. Verify the hashes against the [third-party notices](THIRD_PARTY_NOTICES.md).
 
@@ -55,12 +55,12 @@ The build machine must have cached dependencies and Tauri tooling or access to d
 
 The React interface lives in `src/`, the Rust engine in `src-tauri/src/` and integration tests in `src-tauri/tests/`.
 
-See [contribution guidelines](CONTRIBUTING.md), [packaging](docs/RELEASING.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Rewind is licensed under [GPL-3.0-or-later](LICENSE). The bundled FFmpeg license applies to the media tools.
+See [contribution guidelines](CONTRIBUTING.md), [packaging](docs/RELEASING.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Rewindr is licensed under [GPL-3.0-or-later](LICENSE). The bundled FFmpeg license applies to the media tools.
 
 ## Acknowledgements
 
-Rewind was built with the assistance of Claude by Anthropic
+Rewindr was built with the assistance of Claude by Anthropic
 and Codex by OpenAI. Both tools were used throughout development
 for implementation, debugging, testing and refinement.
 
-Claude generated the Rewind logo and default notification sound specifically for this project.
+Claude generated the Rewindr logo and default notification sound specifically for this project.
