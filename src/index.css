@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --color-ink: var(--ui-ink);
+  --color-base: var(--ui-base);
+  --color-panel: var(--ui-panel);
+  --color-raised: var(--ui-raised);
+  --color-hover: var(--ui-hover);
+  --color-line: var(--ui-line);
+  --color-line-strong: var(--ui-line-strong);
+  --color-control: var(--ui-control);
+  --color-track: var(--ui-track);
+  --color-text: var(--ui-text);
+  --color-dim: var(--ui-dim);
+  --color-faint: var(--ui-faint);
+  --color-accent: var(--ui-accent);
+  --color-action: var(--ui-action);
+  --color-action-hover: var(--ui-action-hover);
+  --color-on-action: var(--ui-on-action);
+  --color-good: var(--ui-good);
+  --color-warn: var(--ui-warn);
+  --color-bad: var(--ui-bad);
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 5px;
+  --radius-xl: 6px;
+  --radius-2xl: 7px;
+  --radius-3xl: 8px;
+  --radius-card: 7px;
+}
+
+:root, [data-theme="default"] {
+  color-scheme: dark;
+  --ui-ink: #111315;
+  --ui-base: #181a1d;
+  --ui-panel: #202226;
+  --ui-raised: #292c31;
+  --ui-hover: #33373d;
+  --ui-line: #34373c;
+  --ui-line-strong: #494d54;
+  --ui-control: #79818d;
+  --ui-track: #626a74;
+  --ui-text: #f2f3f5;
+  --ui-dim: #bfc4cc;
+  --ui-faint: #afb5be;
+  --ui-accent: #a9c8e5;
+  --ui-action: #3c5871;
+  --ui-action-hover: #496782;
+  --ui-on-action: #ffffff;
+  --ui-good: #7ad7a6;
+  --ui-warn: #f6ca77;
+  --ui-bad: #ff969b;
+}
+
+[data-theme="purple"] {
+  --ui-ink: #120d1c;
+  --ui-base: #1a1424;
+  --ui-panel: #241c31;
+  --ui-raised: #2e243e;
+  --ui-hover: #3a2d4d;
+  --ui-line: #3c304c;
+  --ui-line-strong: #544365;
+  --ui-control: #917fa7;
+  --ui-track: #725c89;
+  --ui-accent: #c6acff;
+  --ui-action: #6337a4;
+  --ui-action-hover: #7244b5;
+}
+
+[data-theme="oled-black"] {
+  --ui-ink: #000000;
+  --ui-base: #000000;
+  --ui-panel: #000000;
+  --ui-raised: #111111;
+  --ui-hover: #202020;
+  --ui-line: #292929;
+  --ui-line-strong: #424242;
+  --ui-control: #787878;
+  --ui-track: #636363;
+  --ui-accent: #dbdee3;
+  --ui-action: #3a3d43;
+  --ui-action-hover: #50535a;
+}
+
+[data-theme="midnight"] {
+  --ui-ink: #08101d;
+  --ui-base: #0d1728;
+  --ui-panel: #142238;
+  --ui-raised: #1b2d47;
+  --ui-hover: #243a58;
+  --ui-line: #263952;
+  --ui-line-strong: #3b516c;
+  --ui-control: #758ca7;
+  --ui-track: #546e90;
+  --ui-accent: #8ac3ff;
+  --ui-action: #23599c;
+  --ui-action-hover: #2d68af;
+}
+
+[data-theme="forest"] {
+  --ui-ink: #0b1512;
+  --ui-base: #101e19;
+  --ui-panel: #182922;
+  --ui-raised: #20352b;
+  --ui-hover: #2a4236;
+  --ui-line: #2b4036;
+  --ui-line-strong: #40594c;
+  --ui-control: #7a9485;
+  --ui-track: #567562;
+  --ui-accent: #91dfb5;
+  --ui-action: #216344;
+  --ui-action-hover: #297451;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --ui-ink: #eceff2;
+  --ui-base: #f5f6f8;
+  --ui-panel: #ffffff;
+  --ui-raised: #f0f2f5;
+  --ui-hover: #e3e7ec;
+  --ui-line: #dce0e5;
+  --ui-line-strong: #c5cbd3;
+  --ui-control: #707b88;
+  --ui-track: #77828f;
+  --ui-text: #1c222b;
+  --ui-dim: #434d59;
+  --ui-faint: #515b67;
+  --ui-accent: #204d7a;
+  --ui-action: #315b82;
+  --ui-action-hover: #254b70;
+  --ui-good: #11663e;
+  --ui-warn: #824b08;
+  --ui-bad: #99202b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ui-base);
+  color: var(--ui-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  overflow: hidden;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ui-track) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--ui-track);
+  border-radius: 5px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--ui-control);
+  background-clip: content-box;
+  border: 3px solid transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ui-accent);
+  outline-offset: 2px;
+}
+
+/* The two snapshots stay opaque for readable text. Pointer events pass through
+   to the live controls while the new theme spreads across the old one. */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(root),
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-image-pair(root) {
+  isolation: auto;
+}
+
+.theme-choice {
+  background: var(--ui-panel);
+  border-color: var(--ui-line-strong);
+}
+.theme-choice:hover {
+  background: var(--ui-hover);
+  border-color: var(--ui-control);
+}
+.theme-choice:has(:checked) {
+  background: color-mix(in srgb, var(--ui-accent) 12%, var(--ui-panel));
+  border-color: var(--ui-accent);
+}
+.theme-choice:has(:focus-visible) {
+  outline: 2px solid var(--ui-accent);
+  outline-offset: 2px;
+}
+
+button:disabled:not([role="switch"]), input:disabled, select:disabled, option:disabled {
+  color: var(--ui-faint);
+  background: var(--ui-ink);
+  border-color: var(--ui-line-strong);
+  cursor: not-allowed;
+}
+button:disabled :is(svg, span, kbd) {
+  color: inherit;
+}
+button:disabled[role="switch"] {
+  cursor: not-allowed;
+  background: var(--ui-track);
+  outline: 1px dashed var(--ui-faint);
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.toast-in {
+  animation: toast-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.fade-in {
+  animation: fade-in 0.16s ease-out;
+}
+
+.skeleton {
+  background: var(--ui-raised);
+}
+
+/* Range inputs */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 3px;
+  background: linear-gradient(
+    to right,
+    var(--ui-accent) var(--fill, 0%),
+    var(--ui-track) var(--fill, 0%)
+  );
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--ui-text);
+  transition: transform 0.12s;
+}
+input[type="range"]:hover::-webkit-slider-thumb {
+  transform: scale(1.1);
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+}
+select option {
+  background: var(--ui-panel);
+  color: var(--ui-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* While the window is hidden or minimized the app freezes all animation (see store.tsx). */
+html[data-idle] *,
+html[data-idle] *::before,
+html[data-idle] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@keyframes banner-in {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.banner-in {
+  animation: banner-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
