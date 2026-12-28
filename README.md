@@ -1,18 +1,8 @@
-# Rewind 1.0.4-beta.2
+# Rewind
 
-Save a moment after it happens. Rewind keeps a rolling recording on your PC. Press a shortcut to save the last 30 seconds, one minute or a custom interval, with optional footage after the press. Browse, play and trim clips from Rewind, Medal and OBS in one library.
+A completely ad-free payment-free annoying-free clipping software for Windows.
 
-Rewind is free and works offline on Windows 10 and 11 x64. It has no accounts, ads, telemetry or watermarks. The beta is awaiting release approval. See the [release notes](CHANGELOG.md), [known limitations](docs/LIMITATIONS.md) and [privacy notice](docs/PRIVACY.md).
-
-## Install and save your first clip
-
-1. Upgrading? Quit Rewind from the tray and back up your clips and `%APPDATA%\com.rewind.clipper`. Leave **Delete the application data** unchecked if prompted.
-2. Verify the installer against its SHA-256 file, then run it. The unsigned beta installer includes FFmpeg, FFprobe and the offline WebView2 installer.
-3. Open **Rewind** from Start. Choose a local clips folder and the display you play on. Rewind captures the entire display. The microphone starts off.
-4. Wait for **Recording** and 30 seconds of buffered footage. Press **Ctrl+Alt+F8** and open the new clip in **Library**. **Alt+F8** saves up to a minute.
-5. Closing the window normally keeps recording in the tray. Choose **Quit Rewind** from the tray to stop it completely.
-
-See the [first launch guide](docs/FIRST_LAUNCH.md) and [troubleshooting](docs/TROUBLESHOOTING.md). Choose a theme in Settings → Appearance and save it locally.
+Rewind is free and works offline on Windows 10 and 11 x64. It has no accounts, ads, telemetry or watermarks. See the [release notes](CHANGELOG.md), [known limitations](docs/LIMITATIONS.md) and [privacy notice](docs/PRIVACY.md).
 
 ## Optional update checks
 
